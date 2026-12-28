@@ -1,9 +1,9 @@
 class Bloodpdf < Formula
   desc "Pure-Blood (caps: [], 0 unsafe) HTML5+CSS3 to PDF 1.7 engine (0.9983 SSIM Chrome 159, O(1) streaming)"
   homepage "https://ilyasakin.dev/bloodpdf/"
-  url "https://github.com/ilyasakin/bloodpdf/releases/download/v1.1.1/bloodpdf-v1.1.1-darwin-arm64.tar.gz"
-  version "1.1.1"
-  sha256 "fb538c44d2b6ac0204377a79252ce3a643b448dc279e3f5309bc7c97498298bb"
+  url "https://github.com/ilyasakin/bloodpdf/releases/download/v1.2.0/bloodpdf-v1.2.0-darwin-arm64.tar.gz"
+  version "1.2.0"
+  sha256 "a4dcfa3044d3e55dc697d0bc525a7aa204398edcb10b9c4eee84e25f7dfaa85c"
   license "MIT"
 
   depends_on arch: :arm64

@@ -3,7 +3,7 @@ class Bloodpdf < Formula
   homepage "https://ilyasakin.dev/bloodpdf/"
   url "https://github.com/ilyasakin/bloodpdf/releases/download/v1.2.3/bloodpdf-v1.2.3-darwin-arm64.tar.gz"
   version "1.2.3"
-  sha256 "06a24e2cda4671b04e608400a468166adbe1a22ae8b32990cc5b7fbabf2fa0e2"
+  sha256 "ae1886c762d97b382d4c0eecf08b2d0278d2be7871e9b345d1bf8b68e3591358"
   license "MIT"
 
   depends_on arch: :arm64
@@ -15,6 +15,6 @@ class Bloodpdf < Formula
   end
 
   test do
-    assert_match "bloodpdf 1.1.1", shell_output("#{bin}/bloodpdf --version")
+    assert_match "bloodpdf 1.2.3", shell_output("#{bin}/bloodpdf --version")
   end
 end

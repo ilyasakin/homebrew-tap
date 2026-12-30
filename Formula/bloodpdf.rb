@@ -1,24 +1,24 @@
 class Bloodpdf < Formula
   desc "Fast, deterministic, SSRF-impossible HTML/CSS-to-PDF engine with PDF/A-2/3 and PDF/UA-1"
   homepage "https://ilyasakin.dev/bloodpdf/"
-  version "1.6.0"
+  version "1.7.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ilyasakin/bloodpdf/releases/download/v1.6.0/bloodpdf-v1.6.0-darwin-arm64.tar.gz"
-      sha256 "e77b317909922dc45a4598c49c124b51652b4428ec752d6921823fadfb9d9dbd"
+      url "https://github.com/ilyasakin/bloodpdf/releases/download/v1.7.0/bloodpdf-v1.7.0-darwin-arm64.tar.gz"
+      sha256 "c62e174018126ac4a89d05d168f237c32d9e4ebbe68317dda347ff5ce4b1396d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ilyasakin/bloodpdf/releases/download/v1.6.0/bloodpdf-v1.6.0-linux-arm64.tar.gz"
-      sha256 "ef9d9fe60f1b3a8f2015c7472403a110943468a59a198fe5bf714d05b1301874"
+      url "https://github.com/ilyasakin/bloodpdf/releases/download/v1.7.0/bloodpdf-v1.7.0-linux-arm64.tar.gz"
+      sha256 "aaa2220699f83d2b699d327ddcf804ea749d7919974e71154377ea7504edfeef"
     end
     on_intel do
-      url "https://github.com/ilyasakin/bloodpdf/releases/download/v1.6.0/bloodpdf-v1.6.0-linux-x86_64.tar.gz"
-      sha256 "65b58227ffb47bf16928af07fc535478ef85303f557548b40f7be84548db90d5"
+      url "https://github.com/ilyasakin/bloodpdf/releases/download/v1.7.0/bloodpdf-v1.7.0-linux-x86_64.tar.gz"
+      sha256 "261c72a5d3419931727f8487eb32bea09e0df7e94ed2eee35d5b691a6063e0d9"
     end
   end
 

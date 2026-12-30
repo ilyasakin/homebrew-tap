@@ -1,13 +1,26 @@
 class Bloodpdf < Formula
-  desc "Pure-Blood (caps: [], 0 unsafe) HTML5+CSS3 to PDF 1.7 engine (0.9983 SSIM Chrome 159, O(1) streaming)"
+  desc "Fast, deterministic, SSRF-impossible HTML/CSS-to-PDF engine with PDF/A-2/3 and PDF/UA-1"
   homepage "https://ilyasakin.dev/bloodpdf/"
-  url "https://github.com/ilyasakin/bloodpdf/releases/download/v1.4.0/bloodpdf-v1.4.0-darwin-arm64.tar.gz"
-  version "1.4.0"
-  sha256 "8b231d0de5d66f679cf4e6b86a39a5780c026756d6bb814edf952a36c4ef58ed"
+  version "1.5.0"
   license "MIT"
 
-  depends_on arch: :arm64
-  depends_on :macos
+  on_macos do
+    on_arm do
+      url "https://github.com/ilyasakin/bloodpdf/releases/download/v1.5.0/bloodpdf-v1.5.0-darwin-arm64.tar.gz"
+      sha256 "ab7e0b6e3a020cddbbf8caeb80f0b895f145f59a9a412479703ecdf3d37c4bcc"
+    end
+  end
+
+  on_linux do
+    on_arm do
+      url "https://github.com/ilyasakin/bloodpdf/releases/download/v1.5.0/bloodpdf-v1.5.0-linux-arm64.tar.gz"
+      sha256 "cc445ccd009b5d965f1f234639d41e781da3cf137c0c6675c95f7a77d9784c0b"
+    end
+    on_intel do
+      url "https://github.com/ilyasakin/bloodpdf/releases/download/v1.5.0/bloodpdf-v1.5.0-linux-x86_64.tar.gz"
+      sha256 "d45f825bab9bac3749e91359c2cd13558420c6a027b0623f2488ef3d2c2196c5"
+    end
+  end
 
   def install
     bin.install "bloodpdf"
@@ -15,6 +28,6 @@ class Bloodpdf < Formula
   end
 
   test do
-    assert_match "bloodpdf 1.3.0", shell_output("#{bin}/bloodpdf --version")
+    assert_match "bloodpdf #{version}", shell_output("#{bin}/bloodpdf --version")
   end
 end

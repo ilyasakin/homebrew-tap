@@ -1,9 +1,9 @@
 class BloodywasmOptimizer < Formula
-  desc "Pure-Blood (caps: [], 0 unsafe) WebAssembly binary optimizer — 30.8x faster than Binaryen wasm-opt"
+  desc "Zero-import WebAssembly optimizer, SIMD128 vectorizer, and .bwasm wire codec written in pure Blood"
   homepage "https://ilyasakin.dev/bloodywasm-optimizer/"
-  url "https://github.com/ilyasakin/bloodywasm-optimizer/releases/download/v1.0.0/bloodywasm-optimizer-v1.0.0-darwin-arm64.tar.gz"
-  version "1.0.0"
-  sha256 "1b5d1311851a567618ebd7604fc651203b9507b03a1f5697587b95a2d02a466d"
+  url "https://github.com/ilyasakin/bloodywasm-optimizer/releases/download/v2.0.0/bloodywasm-optimizer-v2.0.0-darwin-arm64.tar.gz"
+  version "2.0.0"
+  sha256 "9332b6a77dfaaa88517e87a18e04f2218e6e3f2fc3e4928f2d3de02578af2d93"
   license "MIT"
 
   depends_on arch: :arm64
